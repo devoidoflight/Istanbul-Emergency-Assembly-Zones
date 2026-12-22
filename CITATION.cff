@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Istanbul Emergency Assembly Zones"
+abstract: "Boundaries, names and addresses of the designated emergency assembly areas in Istanbul, Türkiye. Source: AFAD."
+authors:
+  - family-names: "Göksel"
+    given-names: "Mehmet Boran"
+    orcid: "https://orcid.org/0009-0008-4472-4875"
+date-released: "2025-04-23"
+license: CC-BY-4.0
+url: "https://github.com/devoidoflight/Istanbul-Emergency-Assembly-Zones"
+keywords:
+  - Istanbul
+  - earthquake
+  - emergency assembly areas
+  - disaster management
+  - GIS
