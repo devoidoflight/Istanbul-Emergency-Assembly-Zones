@@ -66,6 +66,12 @@ zones = gpd.GeoDataFrame(
 - Aşkın, G. D., & Aşkın, O. (2026). Walkable Access to Earthquake Assembly Points Considering Building Mass–Street Geometry (H/W) Risks: A Comparative Neighbourhood-Scale Analysis in Istanbul. *Buildings, 16*(19), 3767. <https://www.mdpi.com/2075-5309/16/19/3767>
 - Massink, W., & Göksel, M. B. Out of space: Lack of safe zones deepens İstanbul's earthquake risks. *Turkey recap*. <https://www.turkeyrecap.com/p/out-of-space-lack-of-safe-zones-deepens>
 
-## License
+## License and credit
 
-This dataset is licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
+© Mehmet Boran Göksel. This dataset is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+You can use, share and adapt it, including commercially, as long as you give credit. **Please credit "Mehmet Boran Göksel" by name, not by username**, link to the source and the license, and say if you made changes.
+
+Suggested citation:
+
+> Göksel, M. B. (2025). *Istanbul Emergency Assembly Zones* [Dataset]. GitHub. https://github.com/devoidoflight/Istanbul-Emergency-Assembly-Zones
